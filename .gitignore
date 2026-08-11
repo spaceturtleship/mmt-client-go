@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Go build/test artifacts
+*.test
+*.out
+coverage.out
+
+# Secrets / tooling (required by global pre-commit hook)
+.env
+.env.local
+.mcp.json
+config.json
+.claude/
+.hermes/
+.omp/
+.agents/
+.cagent/
+.kimi/
